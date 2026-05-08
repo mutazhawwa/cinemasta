@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Cinemaesta</title>
+
+  
+  <script src="tailwind.min.js"></script>
+</head>
+
+<body class="bg-gray-100">
+
+  
+  <nav class="bg-black text-white p-4">
+    <div class="flex justify-between items-center">
+
+      <h1 class="text-2xl font-bold text-red-500">
+        Cinema
+      </h1>
+
+      <ul class="flex gap-4">
+        <li><a href="#home" class="hover:text-red-400">Home</a></li>
+        <li><a href="#movies" class="hover:text-red-400">Movies</a></li>
+        <li><a href="#booking" class="hover:text-red-400">Booking</a></li>
+      </ul>
+
+    </div>
+  </nav>
+
+  
+  <section id="home" class="text-center py-20 bg-red-100">
+
+    <h2 class="text-4xl font-bold mb-4">
+      Welcome To Our Cinema 🎬
+    </h2>
+
+    <p class="text-lg mb-6">
+      Watch the newest movies with us
+    </p>
+
+    <button   class="bg-red-500 text-white px-6 py-2 rounded hover:bg-red-600">
+      Book Now
+    </button>
+
+  </section>
+
+ 
+  <section id="movies" class="py-16">
+
+    <h2 class="text-3xl font-bold text-center mb-10">
+      Movies
+    </h2>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6 px-10">
+
+      
+      <div class="bg-white p-4 rounded shadow text-center">
+
+        <img
+          src="OIP.webp"
+          class="rounded mb-4 h-52 w-full object-cover"
+        >
+
+        <h3 class="text-2xl font-bold mb-2">
+          Avengers
+        </h3>
+
+        <p class="text-gray-600">
+          Action Movie
+        </p>
+
+      </div>
+
+     
+      <div class="bg-white p-4 rounded shadow text-center">
+
+        <img
+          src="R.jpg"
+          class="rounded mb-4 h-52 w-full object-cover"
+        >
+
+        <h3 class="text-2xl font-bold mb-2">
+          Batman
+        </h3>
+
+        <p class="text-gray-600">
+          Super Hero Movie
+        </p>
+
+      </div>
+
+      
+      <div class="bg-white p-4 rounded shadow text-center">
+
+        <img
+          src="OIP (1).webp"
+          class="rounded mb-4 h-52 w-full object-cover"
+        >
+
+        <h3 class="text-2xl font-bold mb-2">
+          Interstellar
+        </h3>
+
+        <p class="text-gray-600">
+          Science Fiction
+        </p>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  
+  <section id="booking" class="bg-white py-16">
+
+    <h2 class="text-3xl font-bold text-center mb-10">
+      Book Ticket
+    </h2>
+
+    <form class="max-w-md mx-auto bg-gray-100 p-6 rounded shadow">
+
+      
+      <div class="mb-4">
+
+        <label class="block mb-2">
+          Name
+        </label>
+
+        <input
+          type="text"
+          placeholder="Enter your name"
+          class="w-full p-2 rounded border"
+        >
+
+      </div>
+
+      
+      <div class="mb-4">
+
+        <label class="block mb-2">
+          Choose Movie
+        </label>
+
+        <select class="w-full p-2 rounded border">
+
+          <option>Avengers</option>
+          <option>Batman</option>
+          <option>Interstellar</option>
+
+        </select>
+
+      </div>
+
+      
+      <div class="mb-4">
+
+        <label class="block mb-2">
+          Number of Tickets
+        </label>
+
+        <input
+          type="number"
+          class="w-full p-2 rounded border"
+        >
+
+      </div>
+
+      
+      <button
+        class="w-full bg-red-500 text-white p-2 rounded hover:bg-red-600"
+      >
+        Confirm Booking
+      </button>
+
+    </form>
+
+  </section>
+
+ 
+  <footer class="bg-black text-white text-center p-4">
+
+    <p>
+      © 2026 Cinemaesta Website
+    </p>
+
+  </footer>
+
+</body>
+</html>
